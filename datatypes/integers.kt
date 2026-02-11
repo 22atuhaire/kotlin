@@ -1,7 +1,7 @@
 
 // The integer contains the following types: Byte, Short, Int, Long
 
-fun main(args : Array<String>) {
+fun main() {
     var myinteger: Int = 100
     println("My integer value is: ${myinteger}")
 
